@@ -1,0 +1,11 @@
+@WebApiMediaTRnet8_HostAddress = http://localhost:5004
+
+GET {{WebApiMediaTRnet8_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{WebApiMediaTRnet8_HostAddress}}/todos/1
+Accept: application/json
+
+###
